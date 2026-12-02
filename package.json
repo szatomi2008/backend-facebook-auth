@@ -1,0 +1,23 @@
+{
+    "name": "facebook-auth",
+    "private": true,
+    "version": "0.0.0",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "api": "node server/index.js"
+    },
+    "dependencies": {
+        "dotenv": "^17.2.0",
+        "express": "^5.1.0",
+        "express-session": "^1.18.1",
+        "react": "^19.1.0",
+        "react-dom": "^19.1.0",
+        "react-facebook-login": "^4.1.1"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-react": "^4.4.1",
+        "vite": "^6.3.5"
+    }
+}
